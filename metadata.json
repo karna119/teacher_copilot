@@ -1,0 +1,8 @@
+{
+  "name": "EduGenie AI",
+  "description": "An AI-powered academic assistant platform that helps educators automate the creation of syllabi, lesson plans, lecture notes, handouts, question papers, quizzes, and outcomes mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
